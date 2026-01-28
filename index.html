@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HD CONCEPTS RMB S.R.L.</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: #0a0f2c;
+            color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            background: linear-gradient(90deg, #b30000, #0033cc);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff4d4d;
+        }
+
+        section {
+            min-height: 100vh;
+            padding: 120px 10%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #b30000, #001f66);
+        }
+
+        .hero h1 {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            margin-top: 30px;
+            padding: 15px 40px;
+            background: #ff0000;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            width: fit-content;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0033cc;
+        }
+
+        .bg-image {
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .bg-image::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 50, 0.75);
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+        }
+
+        h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            color: #ff4d4d;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: rgba(255, 0, 0, 0.1);
+            border-left: 4px solid #0033cc;
+            padding: 25px;
+        }
+
+        footer {
+            background: #020824;
+            padding: 40px;
+            text-align: center;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            background: #0a0f2c;
+            border: 1px solid #0033cc;
+            color: #fff;
+        }
+
+        button {
+            padding: 12px 30px;
+            background: #b30000;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #0033cc;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <strong>HD CONCEPTS RMB</strong>
+    <div>
+        <a href="#home">Acasă</a>
+        <a href="#about">Despre</a>
+        <a href="#services">Servicii</a>
+        <a href="#advantages">Avantaje</a>
+        <a href="#process">Proces</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- 1. HERO -->
+<section id="home" class="hero">
+    <h1>HD CONCEPTS RMB S.R.L.</h1>
+    <p>
+        O companie de consultanță tehnică și suport IT orientată spre soluții reale, nu promisiuni.
+        Oferim intervenții rapide, mentenanță inteligentă și reparații computerizate adaptate mediului
+        de afaceri modern și utilizatorilor care cer stabilitate și performanță.
+    </p>
+    <a href="#contact" class="btn">Contactează-ne</a>
+</section>
+
+<!-- 2. ABOUT -->
+<section id="about" class="bg-image" style="background-image:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1171&auto=format&fit=crop');">
+    <div class="content">
+        <h2>Dincolo de suportul IT clasic</h2>
+        <p>
+            HD CONCEPTS RMB S.R.L. oferă servicii IT construite pe experiență practică și analiză tehnică reală.
+            Ne concentrăm pe rezolvarea cauzelor, nu doar a simptomelor, fie că vorbim de infrastructură,
+            sisteme de operare sau echipamente hardware.
+            Lucrăm direct, transparent și eficient, adaptând fiecare soluție la nevoile clientului.
+            Pentru noi, tehnologia trebuie să funcționeze constant, nu ocazional.
+        </p>
+    </div>
+</section>
+
+<!-- 3. SERVICES -->
+<section id="services">
+    <h2>Soluții care chiar funcționează</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Consultanță Tehnică</h3>
+            <p>
+                Analizăm infrastructura IT și identificăm punctele critice înainte ca acestea să devină probleme.
+                Oferim recomandări clare, aplicabile și adaptate bugetului.
+                Deciziile tehnice devin mai simple și mai sigure.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Suport IT & Mentenanță</h3>
+            <p>
+                Intervenim rapid pentru a menține sistemele funcționale și stabile.
+                Monitorizăm, optimizăm și prevenim blocajele tehnice.
+                Reducem timpii de nefuncționare la minimum.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Reparații Calculatoare</h3>
+            <p>
+                Diagnosticare precisă pentru laptopuri și PC-uri.
+                Reparații hardware și software fără soluții temporare.
+                Prelungim durata de viață a echipamentelor tale.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 4. ADVANTAGES -->
+<section id="advantages">
+    <h2>De ce clienții ne aleg</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Abordare tehnică reală</h3>
+            <p>Fără soluții generice. Fiecare problemă este analizată în profunzime.</p>
+        </div>
+        <div class="card">
+            <h3>Răspuns rapid</h3>
+            <p>Știm că timpul înseamnă bani, intervenim eficient și organizat.</p>
+        </div>
+        <div class="card">
+            <h3>Comunicare clară</h3>
+            <p>Explicăm exact ce se întâmplă și ce urmează, fără jargon inutil.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 5. PROCESS -->
+<section id="process">
+    <h2>Cum lucrăm</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>1. Analiză</h3>
+            <p>Evaluăm situația tehnică și identificăm problema reală.</p>
+        </div>
+        <div class="card">
+            <h3>2. Soluție</h3>
+            <p>Propunem soluția optimă din punct de vedere tehnic și financiar.</p>
+        </div>
+        <div class="card">
+            <h3>3. Implementare</h3>
+            <p>Aplicăm soluția și testăm funcționarea în condiții reale.</p>
+        </div>
+    </div>
+</section>
+
+<!-- 6. CONTACT INFO -->
+<section id="contact" class="bg-image" style="background-image:url('https://images.unsplash.com/photo-1683117927786-f146451082fb?q=80&w=1332&auto=format&fit=crop');">
+    <div class="content">
+        <h2>Hai să discutăm</h2>
+        <p>
+            Dacă ai nevoie de suport IT stabil sau consultanță tehnică de încredere,
+            suntem gata să te ajutăm. Scrie-ne și îți răspundem rapid.
+        </p>
+        <p>
+            📧 team@hdconceptsrmb.org<br>
+            📍 Str. Foscani NR. 11, 125300, Ramnicu Sarat, Buzau
+        </p>
+    </div>
+</section>
+
+<!-- 7. FORM -->
+<section>
+    <h2>Trimite-ne un mesaj</h2>
+    <p>Descrie pe scurt problema sau solicitarea ta.</p>
+    <form>
+        <input type="text" placeholder="Nume">
+        <input type="email" placeholder="Email">
+        <textarea rows="4" placeholder="Mesajul tău"></textarea>
+        <button type="submit">Trimite</button>
+    </form>
+</section>
+
+<!-- 8. FOOTER -->
+<footer>
+    © 2026 HD CONCEPTS RMB S.R.L. | Technical Consulting • IT Support • Computer Repair
+</footer>
+
+</body>
+</html>
